@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-04T09:20:06.492569+00:00",
+  "updated_at": "2026-12-04T19:57:25.304917+00:00",
   "usd_to_myr": 4.167902,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
+    {
+      "id": "eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
+      "title": "Riders Republic",
+      "steam_app_id": "2290180",
+      "store": "Green Man Gaming",
+      "sale_usd": 4.0,
+      "est_deal_myr": 16.67,
+      "steam_myr": 129.0,
+      "steam_retail_myr": 129.0,
+      "savings_vs_steam_myr": 112.33,
+      "discount_pct": 90,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/header.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
+    },
     {
       "id": "QoXqMQT97maP1qKyq2nnS9hpk0PJkHZRvnUwADOtrb8%3D",
       "title": "Frostpunk",
@@ -60,6 +74,20 @@
       "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D"
     },
     {
+      "id": "vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D",
+      "title": "Red Dead Redemption 2",
+      "steam_app_id": "1174180",
+      "store": "Green Man Gaming",
+      "sale_usd": 12.0,
+      "est_deal_myr": 50.01,
+      "steam_myr": 62.25,
+      "steam_retail_myr": 249.0,
+      "savings_vs_steam_myr": 12.24,
+      "discount_pct": 80,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D"
+    },
+    {
       "id": "nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D",
       "title": "Gray Zone Warfare",
       "steam_app_id": "2479810",
@@ -86,20 +114,6 @@
       "discount_pct": 95,
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg",
       "url": "https://www.cheapshark.com/redirect?dealID=ER%2FfOp0PmIbG%2BkoMMkNkd8JljZgzqnQqdZLU%2Bz1MekQ%3D"
-    },
-    {
-      "id": "vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D",
-      "title": "Red Dead Redemption 2",
-      "steam_app_id": "1174180",
-      "store": "Green Man Gaming",
-      "sale_usd": 15.0,
-      "est_deal_myr": 62.52,
-      "steam_myr": 62.25,
-      "steam_retail_myr": 249.0,
-      "savings_vs_steam_myr": -0.27,
-      "discount_pct": 75,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
-      "url": "https://www.cheapshark.com/redirect?dealID=vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D"
     }
   ]
 }
