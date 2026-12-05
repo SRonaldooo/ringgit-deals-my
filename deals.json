@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:47:00+00:00",
+  "updated_at": "2026-12-05T23:30:39+00:00",
   "usd_to_myr": 4.185888,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
@@ -403,6 +403,27 @@
       "url": "https://www.cheapshark.com/redirect?dealID=7RaUWtOid%2F2TpnnkEbejRrKp6XgYlTt23uGMA7bkUYI%3D"
     },
     {
+      "id": "sjlaFOBSmf2J70Fi8G254E1tGP100eB9%2FUP1Kp1mJ%2Bo%3D",
+      "title": "Dreamscaper",
+      "steam_app_id": "1040420",
+      "store": "Fanatical",
+      "sale_usd": 3.99,
+      "normal_usd": 24.99,
+      "est_deal_myr": 16.7,
+      "steam_myr": 59.9,
+      "steam_retail_myr": 59.9,
+      "steam_discount_pct": 0,
+      "savings_vs_steam_myr": 43.2,
+      "savings_vs_steam_pct": 72,
+      "discount_pct": 84,
+      "metacritic": 80,
+      "steam_rating_pct": 91,
+      "steam_rating_text": "Very Positive",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040420/header.jpg",
+      "steam_url": "https://store.steampowered.com/app/1040420/",
+      "url": "https://www.cheapshark.com/redirect?dealID=sjlaFOBSmf2J70Fi8G254E1tGP100eB9%2FUP1Kp1mJ%2Bo%3D"
+    },
+    {
       "id": "e7PQsKZ344m9GeJWIDRot9gkNnnFqOCF3PWJhmiiFwE%3D",
       "title": "This War of Mine",
       "steam_app_id": "282070",
@@ -422,6 +443,27 @@
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/header.jpg",
       "steam_url": "https://store.steampowered.com/app/282070/",
       "url": "https://www.cheapshark.com/redirect?dealID=e7PQsKZ344m9GeJWIDRot9gkNnnFqOCF3PWJhmiiFwE%3D"
+    },
+    {
+      "id": "Hsqrp1sIAPcICWoBchjeKeAUh7HuoLSaGswODarc0z0%3D",
+      "title": "City of Beats",
+      "steam_app_id": "1470390",
+      "store": "Fanatical",
+      "sale_usd": 2.39,
+      "normal_usd": 19.99,
+      "est_deal_myr": 10.0,
+      "steam_myr": 49.0,
+      "steam_retail_myr": 49.0,
+      "steam_discount_pct": 0,
+      "savings_vs_steam_myr": 39.0,
+      "savings_vs_steam_pct": 80,
+      "discount_pct": 88,
+      "metacritic": 79,
+      "steam_rating_pct": 84,
+      "steam_rating_text": "Very Positive",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1470390/header.jpg",
+      "steam_url": "https://store.steampowered.com/app/1470390/",
+      "url": "https://www.cheapshark.com/redirect?dealID=Hsqrp1sIAPcICWoBchjeKeAUh7HuoLSaGswODarc0z0%3D"
     },
     {
       "id": "0u9FkUaBOpMEVpkltZU5qNGGsPhEZwuLygMJxYT%2FiVc%3D",
@@ -655,27 +697,6 @@
       "url": "https://www.cheapshark.com/redirect?dealID=8P%2FCSTgqfVfWWNTTG2CcFRT3ncBUhS5t7jPAQNJXgmk%3D"
     },
     {
-      "id": "Hsqrp1sIAPcICWoBchjeKeAUh7HuoLSaGswODarc0z0%3D",
-      "title": "City of Beats",
-      "steam_app_id": "1470390",
-      "store": "Fanatical",
-      "sale_usd": 2.39,
-      "normal_usd": 19.99,
-      "est_deal_myr": 10.0,
-      "steam_myr": 7.35,
-      "steam_retail_myr": 49.0,
-      "steam_discount_pct": 85,
-      "savings_vs_steam_myr": -2.65,
-      "savings_vs_steam_pct": -36,
-      "discount_pct": 88,
-      "metacritic": 79,
-      "steam_rating_pct": 84,
-      "steam_rating_text": "Very Positive",
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1470390/header.jpg",
-      "steam_url": "https://store.steampowered.com/app/1470390/",
-      "url": "https://www.cheapshark.com/redirect?dealID=Hsqrp1sIAPcICWoBchjeKeAUh7HuoLSaGswODarc0z0%3D"
-    },
-    {
       "id": "JGpINc61AfxQI66303EJkrVoFeH%2FQr87wFQJnIvEyVc%3D",
       "title": "Warhammer: Vermintide 2",
       "steam_app_id": "552500",
@@ -716,27 +737,6 @@
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/235540/header.jpg",
       "steam_url": "https://store.steampowered.com/app/235540/",
       "url": "https://www.cheapshark.com/redirect?dealID=ttG4ss2RIlpq%2FG9nW77Wrd%2FY1sJ0xD7Zu%2Bm4BmqXwR0%3D"
-    },
-    {
-      "id": "sjlaFOBSmf2J70Fi8G254E1tGP100eB9%2FUP1Kp1mJ%2Bo%3D",
-      "title": "Dreamscaper",
-      "steam_app_id": "1040420",
-      "store": "Fanatical",
-      "sale_usd": 3.99,
-      "normal_usd": 24.99,
-      "est_deal_myr": 16.7,
-      "steam_myr": 11.98,
-      "steam_retail_myr": 59.9,
-      "steam_discount_pct": 80,
-      "savings_vs_steam_myr": -4.72,
-      "savings_vs_steam_pct": -39,
-      "discount_pct": 84,
-      "metacritic": 80,
-      "steam_rating_pct": 91,
-      "steam_rating_text": "Very Positive",
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040420/header.jpg",
-      "steam_url": "https://store.steampowered.com/app/1040420/",
-      "url": "https://www.cheapshark.com/redirect?dealID=sjlaFOBSmf2J70Fi8G254E1tGP100eB9%2FUP1Kp1mJ%2Bo%3D"
     },
     {
       "id": "fzu3slAfvO3omqudFI%2FIiiQb4q8Av5DLZ6tXqBJ3jgM%3D",
