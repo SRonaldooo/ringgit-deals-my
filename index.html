@@ -4,136 +4,377 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RinggitDeals MY — Official PC Game Price Comparison vs Steam Malaysia</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Find PC game deals from authorized retailers (Green Man Gaming, Fanatical, Humble Store) that beat Steam Malaysia's MYR prices. Updated every 6 hours." />
+  <meta name="theme-color" content="#020617" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RinggitDeals MY — Beat Steam Malaysia prices" />
+  <meta property="og:description" content="Official publisher-sourced Steam keys compared live against Steam Malaysia (MYR). Updated every 6 hours." />
+  <meta property="og:url" content="https://sronaldooo.github.io/ringgit-deals-my/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇲🇾</text></svg>" />
+  <style>
+    :root {
+      --bg: #020617; --panel: #0f172a; --panel-2: #1e293b; --border: #1e293b; --border-hi: #334155;
+      --text: #f1f5f9; --muted: #94a3b8; --dim: #64748b;
+      --accent: #34d399; --accent-strong: #059669; --accent-hover: #10b981;
+      --warn: #fcd34d; --sky: #0ea5e9; --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+      background: var(--bg); color: var(--text);
+      font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; width: 100%; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(15, 23, 42, .85); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .head { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; justify-content: space-between; padding: .9rem 1rem; }
+    h1 { margin: 0; font-size: 1.25rem; color: var(--accent); letter-spacing: -.01em; }
+    .tagline { margin: 0; font-size: .75rem; color: var(--muted); }
+    .btn-tg {
+      background: var(--sky); color: #020617; font-weight: 600; font-size: .8rem;
+      padding: .5rem .9rem; border-radius: 8px; text-decoration: none; white-space: nowrap;
+    }
+    .btn-tg:hover { background: #38bdf8; }
+
+    .controls { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; padding: 1.25rem 0 .75rem; }
+    input[type=search], select {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border-hi);
+      border-radius: 8px; padding: .45rem .7rem; font: inherit; font-size: .85rem;
+    }
+    input[type=search] { flex: 1 1 14rem; min-width: 0; }
+    input:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .toggle { display: flex; align-items: center; gap: .4rem; font-size: .8rem; color: #cbd5e1; cursor: pointer; user-select: none; }
+    .toggle input { accent-color: var(--accent-hover); }
+
+    .chips { display: flex; flex-wrap: wrap; gap: .4rem; padding-bottom: 1rem; }
+    .chip {
+      font: inherit; font-size: .75rem; color: #cbd5e1; cursor: pointer;
+      background: var(--panel); border: 1px solid var(--border-hi); border-radius: 999px; padding: .25rem .75rem;
+    }
+    .chip[aria-pressed=true] { background: rgba(52, 211, 153, .15); border-color: rgba(52, 211, 153, .5); color: var(--accent); }
+
+    .status {
+      display: flex; flex-wrap: wrap; gap: .4rem 1rem; justify-content: space-between; align-items: center;
+      font-size: .75rem; color: var(--muted); background: var(--panel); border: 1px solid var(--border);
+      border-radius: 8px; padding: .6rem 1rem; margin-bottom: 1rem;
+    }
+    .status .ok { color: var(--accent); font-weight: 500; }
+    .status.stale { border-color: rgba(252, 211, 77, .4); }
+    .status.stale #metaText { color: var(--warn); }
+
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin-bottom: 1.25rem; }
+    .stat { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .75rem 1rem; }
+    .stat b { display: block; font-size: 1.35rem; color: var(--text); font-variant-numeric: tabular-nums; }
+    .stat span { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+
+    .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+      display: flex; flex-direction: column; transition: border-color .15s, transform .15s;
+    }
+    .card:hover { border-color: var(--border-hi); transform: translateY(-2px); }
+    .thumb { position: relative; aspect-ratio: 460 / 215; background: var(--panel-2); }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb .pct {
+      position: absolute; top: .5rem; right: .5rem; background: var(--accent-strong); color: #fff;
+      font-weight: 700; font-size: .8rem; padding: .15rem .5rem; border-radius: 6px;
+    }
+    .body { padding: 1rem; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
+    .meta { display: flex; justify-content: space-between; gap: .5rem; font-size: .75rem; color: var(--muted); }
+    .meta .store { color: #cbd5e1; font-weight: 500; }
+    h2 { margin: 0; font-size: 1rem; line-height: 1.35; color: #fff; }
+    .tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+    .tag { font-size: .7rem; font-weight: 600; padding: .2rem .5rem; border-radius: 5px; border: 1px solid; }
+    .tag.save { background: rgba(16, 185, 129, .15); color: #6ee7b7; border-color: rgba(16, 185, 129, .35); }
+    .tag.lose { background: rgba(245, 158, 11, .15); color: var(--warn); border-color: rgba(245, 158, 11, .35); }
+    .tag.info { background: transparent; color: var(--muted); border-color: var(--border-hi); font-weight: 500; }
+    .prices { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid var(--border); padding-top: .75rem; }
+    .prices small { display: block; font-size: .7rem; color: var(--muted); }
+    .deal-price { font-size: 1.2rem; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .usd { font-size: .75rem; color: var(--dim); }
+    .steam-price { text-align: right; font-size: .9rem; color: #cbd5e1; font-variant-numeric: tabular-nums; }
+    .steam-price s { color: var(--dim); font-size: .75rem; margin-right: .25rem; }
+    .actions { display: flex; gap: .5rem; }
+    .btn {
+      flex: 1; text-align: center; text-decoration: none; font-weight: 500; font-size: .85rem;
+      padding: .55rem; border-radius: 8px; background: var(--accent-strong); color: #fff;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn.ghost { flex: 0 0 auto; padding: .55rem .8rem; background: transparent; border: 1px solid var(--border-hi); color: #cbd5e1; }
+    .btn.ghost:hover { border-color: var(--muted); background: var(--panel-2); }
+
+    .empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 3rem 1rem; font-size: .9rem; }
+    .skeleton { height: 22rem; border-radius: var(--radius); background: linear-gradient(90deg, var(--panel) 0%, var(--panel-2) 50%, var(--panel) 100%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
+    @keyframes shimmer { to { background-position: -200% 0; } }
+
+    footer { border-top: 1px solid var(--border); background: var(--panel); margin-top: 3rem; padding: 1.5rem 0; font-size: .75rem; color: var(--muted); }
+    footer p { margin: .4rem 0; }
+
+    @media (max-width: 640px) {
+      header { position: static; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .stat b { font-size: 1.1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
-  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-10">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+<body>
+  <header>
+    <div class="wrap head">
       <div>
-        <h1 class="text-xl font-bold tracking-tight text-emerald-400">🇲🇾 RinggitDeals MY</h1>
-        <p class="text-xs text-slate-400">100% Authorized Steam Keys • Compared Live Against Steam Malaysia (MYR)</p>
+        <h1>🇲🇾 RinggitDeals MY</h1>
+        <p class="tagline">100% Authorized Steam Keys • Compared Live Against Steam Malaysia (MYR)</p>
       </div>
-      <div class="flex flex-wrap items-center gap-3">
-        <input id="searchInput" type="search" placeholder="Search game or store..."
-          class="bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:border-emerald-500" />
-        <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
-          <input id="onlyCheaperToggle" type="checkbox" checked class="accent-emerald-500 rounded" />
-          Beats Steam MY only
-        </label>
-        <a id="telegramBtn" href="https://t.me/" target="_blank" rel="noopener"
-          class="hidden bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs px-3.5 py-2 rounded-lg transition">
-          📢 Join Telegram Alerts
-        </a>
-      </div>
+      <a id="telegramBtn" class="btn-tg" href="https://t.me/" target="_blank" rel="noopener" hidden>📢 Join Telegram Alerts</a>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 py-6 flex-1 w-full">
-    <div id="statusBanner" class="mb-6 text-xs text-slate-400 flex flex-col sm:flex-row justify-between sm:items-center gap-2 bg-slate-900 border border-slate-800 rounded-lg px-4 py-2.5">
+  <main class="wrap" style="flex:1">
+    <div class="controls" role="search">
+      <label for="searchInput" class="sr-only">Search games or stores</label>
+      <input id="searchInput" type="search" placeholder="Search game or store..." autocomplete="off" />
+      <label for="sortSelect" class="sr-only">Sort deals</label>
+      <select id="sortSelect">
+        <option value="savings">Biggest RM savings</option>
+        <option value="savings_pct">Biggest % vs Steam MY</option>
+        <option value="price">Lowest price</option>
+        <option value="discount">Biggest USD discount</option>
+        <option value="rating">Best rated</option>
+        <option value="title">Title A–Z</option>
+      </select>
+      <label class="toggle">
+        <input id="onlyCheaperToggle" type="checkbox" checked />
+        Beats Steam MY only
+      </label>
+    </div>
+    <div id="storeChips" class="chips" role="group" aria-label="Filter by store"></div>
+
+    <div id="statusBanner" class="status">
       <span id="metaText">Loading latest Malaysian Ringgit comparisons...</span>
-      <span class="text-emerald-400 font-medium">Zero Shared Accounts • Official Publisher Keys Only</span>
+      <span class="ok">Zero Shared Accounts • Official Publisher Keys Only</span>
     </div>
 
-    <div id="dealsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    <div id="stats" class="stats" hidden></div>
+
+    <div id="dealsGrid" class="grid" aria-live="polite">
+      <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    </div>
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-900 mt-12 py-6 px-4 text-xs text-slate-400">
-    <div class="max-w-6xl mx-auto space-y-2">
-      <p><strong>Affiliate & Pricing Disclosure:</strong> RinggitDeals MY tracks authorized publisher-sourced PC game retailers (Green Man Gaming, Fanatical, Humble Store) and may earn a commission from qualifying purchases at no extra cost to buyers. Live MYR baseline prices are queried directly from the Steam Malaysia Storefront API.</p>
-      <p><strong>Project & Contact:</strong> Maintained by <a href="https://github.com/SRonaldooo/ringgit-deals-my" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">SRonaldooo/ringgit-deals-my</a> • Support & Inquiries: <a href="https://github.com/SRonaldooo/ringgit-deals-my/issues" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">GitHub Issues</a></p>
+  <footer>
+    <div class="wrap">
+      <p><strong>Affiliate &amp; Pricing Disclosure:</strong> RinggitDeals MY tracks authorized publisher-sourced PC game retailers (Green Man Gaming, Fanatical, Humble Store) and may earn a commission from qualifying purchases at no extra cost to buyers. Live MYR baseline prices are queried directly from the Steam Malaysia Storefront API. Deal prices in RM are estimates converted from USD at the shown exchange rate; your bank's rate and fees may differ.</p>
+      <p><strong>Project &amp; Contact:</strong> Maintained by <a href="https://github.com/SRonaldooo/ringgit-deals-my" target="_blank" rel="noopener">SRonaldooo/ringgit-deals-my</a> • Support &amp; Inquiries: <a href="https://github.com/SRonaldooo/ringgit-deals-my/issues" target="_blank" rel="noopener">GitHub Issues</a></p>
     </div>
   </footer>
 
   <script>
     // Optional fallback if you didn't use an @username chat ID: paste e.g. "https://t.me/yourchannel" here
     const DEFAULT_TELEGRAM_URL = "";
+    const STALE_AFTER_HOURS = 12;
 
-    const FALLBACK_DATA = {
-      updated_at: new Date().toISOString(),
-      usd_to_myr: 4.11,
-      preview: true,
-      deals: []
+    const $ = (id) => document.getElementById(id);
+    const state = { deals: [], store: "All" };
+
+    const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => (
+      { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+    ));
+    const safeUrl = (value) => {
+      try {
+        const u = new URL(value, location.href);
+        return u.protocol === "https:" || u.protocol === "http:" ? u.href : "#";
+      } catch { return "#"; }
+    };
+    const rm = (n) => `RM ${Number(n || 0).toFixed(2)}`;
+
+    function timeAgo(date) {
+      const mins = Math.round((Date.now() - date.getTime()) / 60000);
+      if (mins < 1) return "just now";
+      if (mins < 60) return `${mins} min ago`;
+      const hrs = Math.round(mins / 60);
+      if (hrs < 48) return `${hrs} hour${hrs === 1 ? "" : "s"} ago`;
+      return `${Math.round(hrs / 24)} days ago`;
+    }
+
+    const SORTERS = {
+      savings: (a, b) => b.savings_vs_steam_myr - a.savings_vs_steam_myr,
+      savings_pct: (a, b) => (b.savings_vs_steam_pct ?? 0) - (a.savings_vs_steam_pct ?? 0),
+      price: (a, b) => a.est_deal_myr - b.est_deal_myr,
+      discount: (a, b) => b.discount_pct - a.discount_pct,
+      rating: (a, b) => (b.steam_rating_pct ?? b.metacritic ?? 0) - (a.steam_rating_pct ?? a.metacritic ?? 0),
+      title: (a, b) => a.title.localeCompare(b.title),
     };
 
-    let allDeals = [];
+    function readFilters() {
+      return {
+        q: $("searchInput").value.trim().toLowerCase(),
+        onlyCheaper: $("onlyCheaperToggle").checked,
+        sort: $("sortSelect").value,
+      };
+    }
+
+    function syncUrl({ q, onlyCheaper, sort }) {
+      const p = new URLSearchParams();
+      if (q) p.set("q", q);
+      if (!onlyCheaper) p.set("all", "1");
+      if (sort !== "savings") p.set("sort", sort);
+      if (state.store !== "All") p.set("store", state.store);
+      const qs = p.toString();
+      history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+    }
+
+    function restoreFromUrl() {
+      const p = new URLSearchParams(location.search);
+      $("searchInput").value = p.get("q") || "";
+      $("onlyCheaperToggle").checked = p.get("all") !== "1";
+      if (p.get("sort") && SORTERS[p.get("sort")]) $("sortSelect").value = p.get("sort");
+      state.store = p.get("store") || "All";
+    }
+
+    function renderChips() {
+      const stores = ["All", ...new Set(state.deals.map((d) => d.store))].sort((a, b) => (a === "All" ? -1 : b === "All" ? 1 : a.localeCompare(b)));
+      if (!stores.includes(state.store)) state.store = "All";
+      $("storeChips").innerHTML = stores.map((s) =>
+        `<button type="button" class="chip" data-store="${escapeHtml(s)}" aria-pressed="${s === state.store}">${escapeHtml(s)}</button>`
+      ).join("");
+    }
+
+    function renderStats(list) {
+      const beating = state.deals.filter((d) => d.savings_vs_steam_myr > 0);
+      if (!beating.length) { $("stats").hidden = true; return; }
+      const best = beating.reduce((a, b) => (b.savings_vs_steam_myr > a.savings_vs_steam_myr ? b : a));
+      const total = beating.reduce((sum, d) => sum + d.savings_vs_steam_myr, 0);
+      $("stats").innerHTML = `
+        <div class="stat"><b>${beating.length}</b><span>Deals beating Steam MY</span></div>
+        <div class="stat"><b>${rm(best.savings_vs_steam_myr)}</b><span>Top saving · ${escapeHtml(best.title)}</span></div>
+        <div class="stat"><b>${rm(total)}</b><span>Combined savings</span></div>
+        <div class="stat"><b>${list.length}</b><span>Showing now</span></div>`;
+      $("stats").hidden = false;
+    }
+
+    function cardHtml(d) {
+      const beats = d.savings_vs_steam_myr > 0;
+      const tags = [
+        beats
+          ? `<span class="tag save">Save ${rm(d.savings_vs_steam_myr)}${d.savings_vs_steam_pct ? ` (${d.savings_vs_steam_pct}%)` : ""} vs Steam MY</span>`
+          : `<span class="tag lose">Steam MY is ${rm(Math.abs(d.savings_vs_steam_myr))} cheaper</span>`,
+      ];
+      if (d.steam_discount_pct) tags.push(`<span class="tag info">Steam MY on sale -${d.steam_discount_pct}%</span>`);
+      if (d.steam_rating_text) tags.push(`<span class="tag info">👍 ${escapeHtml(d.steam_rating_text)}${d.steam_rating_pct ? ` ${d.steam_rating_pct}%` : ""}</span>`);
+      if (d.metacritic) tags.push(`<span class="tag info">MC ${d.metacritic}</span>`);
+
+      const steamOld = d.steam_retail_myr && d.steam_retail_myr > d.steam_myr ? `<s>${rm(d.steam_retail_myr)}</s>` : "";
+      const steamLink = d.steam_url || (d.steam_app_id ? `https://store.steampowered.com/app/${encodeURIComponent(d.steam_app_id)}/` : "");
+      const title = escapeHtml(d.title);
+
+      return `
+        <article class="card">
+          <div class="thumb">
+            <img src="${escapeHtml(safeUrl(d.thumb))}" alt="${title}" loading="lazy" decoding="async"
+                 width="460" height="215" onerror="this.remove()" />
+            ${d.discount_pct ? `<span class="pct">-${d.discount_pct}%</span>` : ""}
+          </div>
+          <div class="body">
+            <div class="meta"><span class="store">${escapeHtml(d.store)}</span>${d.normal_usd > d.sale_usd ? `<span>Was $${Number(d.normal_usd).toFixed(2)} USD</span>` : ""}</div>
+            <h2>${title}</h2>
+            <div class="tags">${tags.join("")}</div>
+            <div class="prices">
+              <div>
+                <small>Deal (~MYR)</small>
+                <span class="deal-price">${rm(d.est_deal_myr)}</span>
+                <span class="usd">($${Number(d.sale_usd).toFixed(2)})</span>
+              </div>
+              <div class="steam-price">
+                <small>Steam Malaysia</small>
+                ${steamOld}${rm(d.steam_myr)}
+              </div>
+            </div>
+            <div class="actions">
+              <a class="btn" href="${escapeHtml(safeUrl(d.url))}" target="_blank" rel="noopener sponsored">View Official Key Deal →</a>
+              ${steamLink ? `<a class="btn ghost" href="${escapeHtml(safeUrl(steamLink))}" target="_blank" rel="noopener" title="Open on Steam">Steam</a>` : ""}
+            </div>
+          </div>
+        </article>`;
+    }
 
     function renderDeals() {
-      const q = document.getElementById("searchInput").value.toLowerCase();
-      const onlyCheaper = document.getElementById("onlyCheaperToggle").checked;
-      const grid = document.getElementById("dealsGrid");
+      const f = readFilters();
+      syncUrl(f);
+      document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.store === state.store)));
 
-      const filtered = allDeals.filter(d => {
-        const matchesText = d.title.toLowerCase().includes(q) || d.store.toLowerCase().includes(q);
-        const matchesSavings = !onlyCheaper || d.savings_vs_steam_myr > 0;
-        return matchesText && matchesSavings;
-      });
+      const list = state.deals
+        .filter((d) => {
+          const text = `${d.title} ${d.store}`.toLowerCase();
+          return (!f.q || text.includes(f.q))
+            && (!f.onlyCheaper || d.savings_vs_steam_myr > 0)
+            && (state.store === "All" || d.store === state.store);
+        })
+        .sort(SORTERS[f.sort] || SORTERS.savings);
 
-      if (!filtered.length) {
-        grid.innerHTML = `<p class="text-slate-400 text-sm col-span-full">No matching deals beat Steam MY right now. Try unchecking "Beats Steam MY only".</p>`;
-        return;
-      }
+      renderStats(list);
 
-      grid.innerHTML = filtered.map(d => {
-        const beatsSteam = d.savings_vs_steam_myr > 0;
-        const badge = beatsSteam
-          ? `<span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold px-2.5 py-1 rounded">Save RM ${d.savings_vs_steam_myr.toFixed(2)} vs Steam MY</span>`
-          : `<span class="bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-semibold px-2.5 py-1 rounded">Buy on Steam MY (RM ${Math.abs(d.savings_vs_steam_myr).toFixed(2)} cheaper)</span>`;
-
-        return `
-          <article class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between hover:border-slate-700 transition">
-            <div>
-              <img src="${d.thumb}" alt="${d.title}" class="w-full h-40 object-cover bg-slate-800" loading="lazy" />
-              <div class="p-4 space-y-3">
-                <div class="flex items-center justify-between text-xs text-slate-400">
-                  <span class="font-medium text-slate-300">${d.store}</span>
-                  <span>-${d.discount_pct}% USD Retail</span>
-                </div>
-                <h2 class="font-semibold text-base leading-snug text-white">${d.title}</h2>
-                <div>${badge}</div>
-              </div>
-            </div>
-            <div class="p-4 pt-0 space-y-3">
-              <div class="flex items-baseline justify-between border-t border-slate-800 pt-3">
-                <div>
-                  <span class="text-xs text-slate-400 block">Deal (~MYR)</span>
-                  <span class="text-lg font-bold text-emerald-400">RM ${d.est_deal_myr.toFixed(2)}</span>
-                  <span class="text-xs text-slate-500">($${d.sale_usd.toFixed(2)})</span>
-                </div>
-                <div class="text-right">
-                  <span class="text-xs text-slate-400 block">Steam Malaysia</span>
-                  <span class="text-sm font-medium text-slate-300">RM ${d.steam_myr.toFixed(2)}</span>
-                </div>
-              </div>
-              <a href="${d.url}" target="_blank" rel="noopener sponsored"
-                class="block w-full text-center bg-emerald-600 hover:bg-emerald-500 text-white font-medium text-sm py-2 rounded-lg transition">
-                View Official Key Deal →
-              </a>
-            </div>
-          </article>
-        `;
-      }).join("");
+      $("dealsGrid").innerHTML = list.length
+        ? list.map(cardHtml).join("")
+        : `<p class="empty">${state.deals.length
+            ? 'No matching deals right now. Try clearing the search, picking "All" stores, or unchecking "Beats Steam MY only".'
+            : "No deals available at the moment — check back after the next refresh."}</p>`;
     }
 
     async function init() {
-      let payload = FALLBACK_DATA;
+      restoreFromUrl();
+      let payload = null;
       try {
-        const res = await fetch("./deals.json", { cache: "no-store" });
+        const res = await fetch("./deals.json", { cache: "no-cache" });
         if (res.ok) payload = await res.json();
-      } catch (_) {}
+      } catch (_) { /* handled below */ }
 
-      allDeals = payload.deals || [];
-      const tgUrl = payload.telegram_url || DEFAULT_TELEGRAM_URL;
-      if (tgUrl) {
-        const btn = document.getElementById("telegramBtn");
-        btn.href = tgUrl;
-        btn.classList.remove("hidden");
+      if (!payload) {
+        $("metaText").textContent = "Couldn't load the latest deals. Please refresh in a moment.";
+        $("statusBanner").classList.add("stale");
+        $("dealsGrid").innerHTML = "";
+        return;
       }
 
-      document.getElementById("metaText").textContent =
-        `Updated: ${new Date(payload.updated_at).toLocaleString()} • Live FX: 1 USD = RM ${payload.usd_to_myr.toFixed(2)}`;
+      state.deals = Array.isArray(payload.deals) ? payload.deals : [];
 
-      document.getElementById("searchInput").addEventListener("input", renderDeals);
-      document.getElementById("onlyCheaperToggle").addEventListener("change", renderDeals);
+      const tgUrl = payload.telegram_url || DEFAULT_TELEGRAM_URL;
+      if (tgUrl) {
+        $("telegramBtn").href = safeUrl(tgUrl);
+        $("telegramBtn").hidden = false;
+      }
+
+      const updated = new Date(payload.updated_at);
+      const fx = Number(payload.usd_to_myr);
+      const parts = [];
+      if (!isNaN(updated)) {
+        parts.push(`Updated ${timeAgo(updated)}`);
+        $("metaText").title = updated.toLocaleString();
+        if ((Date.now() - updated) / 36e5 > STALE_AFTER_HOURS) {
+          parts.push("⚠️ prices may be outdated");
+          $("statusBanner").classList.add("stale");
+        }
+      }
+      if (fx) parts.push(`Live FX: 1 USD = RM ${fx.toFixed(4)}`);
+      $("metaText").textContent = parts.join(" • ");
+
+      renderChips();
+      $("searchInput").addEventListener("input", renderDeals);
+      $("onlyCheaperToggle").addEventListener("change", renderDeals);
+      $("sortSelect").addEventListener("change", renderDeals);
+      $("storeChips").addEventListener("click", (e) => {
+        const chip = e.target.closest(".chip");
+        if (!chip) return;
+        state.store = chip.dataset.store;
+        renderDeals();
+      });
       renderDeals();
     }
 
