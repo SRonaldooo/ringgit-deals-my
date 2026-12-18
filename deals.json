@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:33:43+00:00",
-  "usd_to_myr": 4.18076,
+  "updated_at": "2026-12-18T02:51:56+00:00",
+  "usd_to_myr": 4.182155,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
     {
@@ -31,11 +31,11 @@
       "store": "Green Man Gaming",
       "sale_usd": 25.99,
       "normal_usd": 39.99,
-      "est_deal_myr": 108.66,
+      "est_deal_myr": 108.69,
       "steam_myr": 77.87,
       "steam_retail_myr": 119.8,
       "steam_discount_pct": 35,
-      "savings_vs_steam_myr": -30.79,
+      "savings_vs_steam_myr": -30.82,
       "savings_vs_steam_pct": -40,
       "discount_pct": 35,
       "metacritic": null,
