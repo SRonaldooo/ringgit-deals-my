@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:01:52+00:00",
+  "updated_at": "2026-12-22T22:33:21+00:00",
   "usd_to_myr": 4.18706,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
@@ -23,6 +23,27 @@
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg",
       "steam_url": "https://store.steampowered.com/app/315210/",
       "url": "https://www.cheapshark.com/redirect?dealID=ER%2FfOp0PmIbG%2BkoMMkNkd8JljZgzqnQqdZLU%2Bz1MekQ%3D"
+    },
+    {
+      "id": "vEKlqdFJ4eyWbeMoP7T%2Fusiv5SX6PVlhIITMSs1bNMQ%3D",
+      "title": "Prison Architect",
+      "steam_app_id": "233450",
+      "store": "Green Man Gaming",
+      "sale_usd": 3.0,
+      "normal_usd": 29.99,
+      "est_deal_myr": 12.56,
+      "steam_myr": 10.3,
+      "steam_retail_myr": 103.0,
+      "steam_discount_pct": 90,
+      "savings_vs_steam_myr": -2.26,
+      "savings_vs_steam_pct": -22,
+      "discount_pct": 90,
+      "metacritic": 83,
+      "steam_rating_pct": 88,
+      "steam_rating_text": "Very Positive",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
+      "steam_url": "https://store.steampowered.com/app/233450/",
+      "url": "https://www.cheapshark.com/redirect?dealID=vEKlqdFJ4eyWbeMoP7T%2Fusiv5SX6PVlhIITMSs1bNMQ%3D"
     },
     {
       "id": "nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D",
