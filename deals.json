@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T22:15:32+00:00",
-  "usd_to_myr": 4.169958,
+  "updated_at": "2026-12-25T03:32:34+00:00",
+  "usd_to_myr": 4.158757,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
     {
@@ -10,11 +10,11 @@
       "store": "Green Man Gaming",
       "sale_usd": 2.91,
       "normal_usd": 69.99,
-      "est_deal_myr": 12.13,
+      "est_deal_myr": 12.1,
       "steam_myr": 14.95,
       "steam_retail_myr": 299.0,
       "steam_discount_pct": 95,
-      "savings_vs_steam_myr": 2.82,
+      "savings_vs_steam_myr": 2.85,
       "savings_vs_steam_pct": 19,
       "discount_pct": 96,
       "metacritic": 63,
@@ -23,27 +23,6 @@
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg",
       "steam_url": "https://store.steampowered.com/app/315210/",
       "url": "https://www.cheapshark.com/redirect?dealID=ER%2FfOp0PmIbG%2BkoMMkNkd8JljZgzqnQqdZLU%2Bz1MekQ%3D"
-    },
-    {
-      "id": "eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-      "title": "Riders Republic",
-      "steam_app_id": "2290180",
-      "store": "Green Man Gaming",
-      "sale_usd": 3.48,
-      "normal_usd": 39.99,
-      "est_deal_myr": 14.51,
-      "steam_myr": 12.9,
-      "steam_retail_myr": 129.0,
-      "steam_discount_pct": 90,
-      "savings_vs_steam_myr": -1.61,
-      "savings_vs_steam_pct": -12,
-      "discount_pct": 91,
-      "metacritic": 78,
-      "steam_rating_pct": 82,
-      "steam_rating_text": "Very Positive",
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/header.jpg",
-      "steam_url": "https://store.steampowered.com/app/2290180/",
-      "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
     }
   ]
 }
