@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:30:41+00:00",
+  "updated_at": "2026-12-26T11:59:50+00:00",
   "usd_to_myr": 4.158549,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
@@ -86,27 +86,6 @@
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg",
       "steam_url": "https://store.steampowered.com/app/1681430/",
       "url": "https://www.cheapshark.com/redirect?dealID=4WxA2jrKKV5Kpbb0dLgNu3QexvPVti65yLZJT1FF%2F0M%3D"
-    },
-    {
-      "id": "8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-      "title": "WRC 9 FIA World Rally Championship",
-      "steam_app_id": "1267540",
-      "store": "Green Man Gaming",
-      "sale_usd": 2.92,
-      "normal_usd": 39.99,
-      "est_deal_myr": 12.14,
-      "steam_myr": 6.5,
-      "steam_retail_myr": 65.0,
-      "steam_discount_pct": 90,
-      "savings_vs_steam_myr": -5.64,
-      "savings_vs_steam_pct": -87,
-      "discount_pct": 93,
-      "metacritic": 80,
-      "steam_rating_pct": 79,
-      "steam_rating_text": "Mostly Positive",
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/header.jpg",
-      "steam_url": "https://store.steampowered.com/app/1267540/",
-      "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D"
     }
   ]
 }
