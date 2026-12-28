@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:32:30+00:00",
+  "updated_at": "2026-12-28T14:55:49+00:00",
   "usd_to_myr": 4.159219,
   "telegram_url": "https://t.me/ringgitdealsmy",
   "deals": [
@@ -46,6 +46,27 @@
       "url": "https://www.cheapshark.com/redirect?dealID=UDgEdfndlmZjHxePow%2FTNj9j%2B3kdCmcb6FNAzH7ocJY%3D"
     },
     {
+      "id": "VpTL4GjRmWbzgyWVRLqZu5yPv03TW8gQQypbMlBxD1E%3D",
+      "title": "Steelrising",
+      "steam_app_id": "1283400",
+      "store": "Green Man Gaming",
+      "sale_usd": 2.19,
+      "normal_usd": 29.99,
+      "est_deal_myr": 9.11,
+      "steam_myr": 8.9,
+      "steam_retail_myr": 89.0,
+      "steam_discount_pct": 90,
+      "savings_vs_steam_myr": -0.21,
+      "savings_vs_steam_pct": -2,
+      "discount_pct": 93,
+      "metacritic": 68,
+      "steam_rating_pct": 73,
+      "steam_rating_text": "Mostly Positive",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/header.jpg",
+      "steam_url": "https://store.steampowered.com/app/1283400/",
+      "url": "https://www.cheapshark.com/redirect?dealID=VpTL4GjRmWbzgyWVRLqZu5yPv03TW8gQQypbMlBxD1E%3D"
+    },
+    {
       "id": "eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
       "title": "Riders Republic",
       "steam_app_id": "2290180",
@@ -86,27 +107,6 @@
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg",
       "steam_url": "https://store.steampowered.com/app/1681430/",
       "url": "https://www.cheapshark.com/redirect?dealID=4WxA2jrKKV5Kpbb0dLgNu3QexvPVti65yLZJT1FF%2F0M%3D"
-    },
-    {
-      "id": "8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-      "title": "WRC 9 FIA World Rally Championship",
-      "steam_app_id": "1267540",
-      "store": "Green Man Gaming",
-      "sale_usd": 2.92,
-      "normal_usd": 39.99,
-      "est_deal_myr": 12.14,
-      "steam_myr": 6.5,
-      "steam_retail_myr": 65.0,
-      "steam_discount_pct": 90,
-      "savings_vs_steam_myr": -5.64,
-      "savings_vs_steam_pct": -87,
-      "discount_pct": 93,
-      "metacritic": 80,
-      "steam_rating_pct": 79,
-      "steam_rating_text": "Mostly Positive",
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/header.jpg",
-      "steam_url": "https://store.steampowered.com/app/1267540/",
-      "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D"
     }
   ]
 }
